@@ -53,3 +53,11 @@ document.getElementById('hormuz-enlarge').addEventListener('click', (event) => {
     hormuzPreview.showModal();
   }
 });
+
+const cablesPreview = document.getElementById('cables-preview');
+document.getElementById('cables-enlarge').addEventListener('click', (event) => {
+  if (typeof cablesPreview.showModal === 'function' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    cablesPreview.showModal();
+  }
+});
