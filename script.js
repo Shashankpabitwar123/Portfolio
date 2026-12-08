@@ -45,29 +45,3 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
 } else {
   document.querySelectorAll('.reveal').forEach((element) => element.classList.add('is-visible'));
 }
-
-const hormuzPreview = document.getElementById('hormuz-preview');
-document.getElementById('hormuz-enlarge').addEventListener('click', (event) => {
-  if (typeof hormuzPreview.showModal === 'function' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-    event.preventDefault();
-    hormuzPreview.showModal();
-  }
-});
-
-const cablesPreview = document.getElementById('cables-preview');
-document.getElementById('cables-enlarge').addEventListener('click', (event) => {
-  if (typeof cablesPreview.showModal === 'function' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-    event.preventDefault();
-    cablesPreview.showModal();
-  }
-});
-
-document.querySelectorAll('[data-preview]').forEach((link) => {
-  const preview = document.getElementById(link.dataset.preview);
-  link.addEventListener('click', (event) => {
-    if (preview && typeof preview.showModal === 'function' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-      event.preventDefault();
-      preview.showModal();
-    }
-  });
-});

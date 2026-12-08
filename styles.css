@@ -600,44 +600,8 @@ footer { background: var(--soft); border-top: 1px solid var(--line-strong); }
 #citi-bike .project-media img,
 #indias-stolen-treasures .project-media img { object-position: center top; }
 
-#hormuz-enlarge { aspect-ratio: 1727 / 1034; cursor: zoom-in; }
-#hormuz-preview {
-  width: min(94vw, 1727px);
-  max-width: 94vw;
-  max-height: 92vh;
-  margin: auto;
-  padding: 0;
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
-}
-#hormuz-preview::backdrop { background: rgb(0 0 0 / .7); }
-#hormuz-preview form { display: flex; justify-content: flex-end; padding: .5rem; }
-#hormuz-preview button { font: inherit; cursor: pointer; padding: .35rem .75rem; }
-#hormuz-preview .preview-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
-#hormuz-preview img { display: block; width: 1727px; max-width: none; height: auto; }
-
-#cables-enlarge { aspect-ratio: 2420 / 1514; cursor: zoom-in; }
-#cables-preview {
-  width: min(94vw, 2420px);
-  max-width: 94vw;
-  max-height: 92vh;
-  margin: auto;
-  padding: 0;
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
-}
-#cables-preview::backdrop { background: rgb(0 0 0 / .7); }
-#cables-preview form { display: flex; justify-content: flex-end; padding: .5rem; }
-#cables-preview button { font: inherit; cursor: pointer; padding: .35rem .75rem; }
-#cables-preview .preview-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
-#cables-preview img { display: block; width: 2420px; max-width: none; height: auto; }
-
-/* Transport projects inherit the existing project layout and hover zoom. */
-.transport-project .project-media { aspect-ratio: 2420 / 1514; cursor: zoom-in; }
+/* Keep dashboard framing and the shared hover zoom with direct links. */
+#strait-of-hormuz .project-media { aspect-ratio: 1727 / 1034; }
+#fibre-optic-cable-system .project-media,
+.transport-project .project-media { aspect-ratio: 2420 / 1514; }
 .transport-project .project-media img { object-position: center top; }
-.transport-preview { width: min(96vw, 1800px); max-width: 96vw; max-height: 92vh; padding: 0; border: 1px solid var(--line-strong); background: var(--surface); }
-.transport-preview::backdrop { background: rgb(0 0 0 / .7); }
-.transport-preview form { display: flex; justify-content: flex-end; padding: .5rem; }
-.transport-preview button { font: inherit; cursor: pointer; padding: .35rem .75rem; }
-.transport-preview .preview-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
-.transport-preview img { display: block; width: 1600px; max-width: none; height: auto; }
