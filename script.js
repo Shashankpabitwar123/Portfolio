@@ -61,3 +61,13 @@ document.getElementById('cables-enlarge').addEventListener('click', (event) => {
     cablesPreview.showModal();
   }
 });
+
+document.querySelectorAll('[data-preview]').forEach((link) => {
+  const preview = document.getElementById(link.dataset.preview);
+  link.addEventListener('click', (event) => {
+    if (preview && typeof preview.showModal === 'function' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      preview.showModal();
+    }
+  });
+});

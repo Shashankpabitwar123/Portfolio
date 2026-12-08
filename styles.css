@@ -631,3 +631,13 @@ footer { background: var(--soft); border-top: 1px solid var(--line-strong); }
 #cables-preview button { font: inherit; cursor: pointer; padding: .35rem .75rem; }
 #cables-preview .preview-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
 #cables-preview img { display: block; width: 2420px; max-width: none; height: auto; }
+
+/* Transport projects inherit the existing project layout and hover zoom. */
+.transport-project .project-media { aspect-ratio: 2420 / 1514; cursor: zoom-in; }
+.transport-project .project-media img { object-position: center top; }
+.transport-preview { width: min(96vw, 1800px); max-width: 96vw; max-height: 92vh; padding: 0; border: 1px solid var(--line-strong); background: var(--surface); }
+.transport-preview::backdrop { background: rgb(0 0 0 / .7); }
+.transport-preview form { display: flex; justify-content: flex-end; padding: .5rem; }
+.transport-preview button { font: inherit; cursor: pointer; padding: .35rem .75rem; }
+.transport-preview .preview-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
+.transport-preview img { display: block; width: 1600px; max-width: none; height: auto; }
