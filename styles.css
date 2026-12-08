@@ -602,6 +602,14 @@ footer { background: var(--soft); border-top: 1px solid var(--line-strong); }
 
 /* Keep dashboard framing and the shared hover zoom with direct links. */
 #strait-of-hormuz .project-media { aspect-ratio: 1727 / 1034; }
-#fibre-optic-cable-system .project-media,
-.transport-project .project-media { aspect-ratio: 2420 / 1514; }
-.transport-project .project-media img { object-position: center top; }
+#fibre-optic-cable-system .project-media { aspect-ratio: 2420 / 1514; }
+/* Frame the four KPI cards and complete map panel; omit the title and evidence tables. */
+.transport-project .project-media { aspect-ratio: 1599 / 950; }
+.transport-project .project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: -10.319%; /* 165px into the 1599px-wide dashboard capture. */
+  transform-origin: center 35%;
+}
+#india-airports .project-media img { margin-top: -10.819%; }
