@@ -12,6 +12,7 @@ Simple, data-focused personal portfolio for Shashank Pabitwar. The page presents
 
 - [PrepInterview AI](https://prepinterviewai.com/) and its [Tableau product analytics story](https://public.tableau.com/app/profile/shashank.pabitwar/viz/PrepInterview_AI_Product_Analytics_Aug_25_Revision/PrepInterviewAIScrollExperience)
 - [PixelPlanes](https://pixelplanes.app/)
+- [Horizon](https://public.tableau.com/app/profile/shashank.pabitwar/viz/Horizon_17975534448480/Horizon) — Earth orbit explorer and ISS assembly story · [View code](https://github.com/Shashankpabitwar123/Horizon-Orbit)
 - CFPB Complaint Operations Analytics — Tableau, Snowflake, dbt, SQL, Python
 - U.S. Airline Operations & Delay Analytics — Excel, Power Query, SQL, DuckDB, Python, statistics
 - NYC Taxi January 2025 Analytics — Power BI, Power Query, DAX, star-schema modeling
